@@ -1,0 +1,76 @@
+*{
+margin: 0;
+padding:0;
+}
+#home{
+    padding-top: 1rem;
+}
+footer,header{
+color: white;
+    background-color: #ff5733;
+    line-height: 25px;
+    padding: 10px;
+}
+
+header{ 
+    height: 30px;
+    justify-content: end; 
+    display: flex;}
+
+    header div{
+        margin-right: 66%;
+    }
+nav{
+    margin: 10px 20px 0px 0px;
+    text-decoration: none;
+    justify-content: end;
+    gap: 40px;
+}
+
+a{color: white;
+    text-decoration: none;
+}
+
+body{
+    text-align: center;
+    background-color: #ffe0d6;
+}
+
+table{margin-left: 10%;
+    width: 80%;
+    justify-content: center;
+    height: 40vh;
+    border-color: #ff5733;
+}
+
+p a{
+    color: black;
+}
+
+h2{
+    background-color: #f7c2b6;
+    text-align: center;
+}
+.pizzadisplay{
+    display: flex;
+    gap: 40px;
+    margin-top: 10px;
+}
+
+.tfoot{
+    background-color: #f5c7be;
+}
+
+#aboutsec{
+    line-height: 40px;
+    background-color: #f7c2b6;
+}
+
+#contact{
+    margin-top: 30px;
+    font-size: 22px;
+}
+
+address{
+line-height: 50px;
+}
